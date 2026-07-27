@@ -1,0 +1,5 @@
+# https://kyklosfrontidas.com/robots.txt
+User-agent: *
+Allow: /
+
+Sitemap: https://kyklosfrontidas.com/sitemap.xml
