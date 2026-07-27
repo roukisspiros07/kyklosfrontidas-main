@@ -125,6 +125,72 @@ a:focus-visible {
   margin-inline: auto;
 }
 
+.answer-block {
+  max-width: 40rem;
+  font-size: 1.125rem;
+  line-height: 1.65;
+  color: var(--color-muted);
+}
+
+.hours-table {
+  width: 100%;
+  max-width: 22rem;
+  margin-top: var(--space-sm);
+  border-collapse: collapse;
+  font-size: 0.9375rem;
+  color: var(--color-muted);
+}
+
+.hours-table th,
+.hours-table td {
+  padding: 0.4rem 0.75rem 0.4rem 0;
+  text-align: left;
+  border-bottom: 1px solid var(--color-sand);
+}
+
+.hours-table th {
+  font-weight: 600;
+  color: var(--color-charcoal);
+}
+
+.hours-table--contact {
+  max-width: 28rem;
+}
+
+.booking-checklist {
+  list-style: none;
+  max-width: 42rem;
+  margin-block: var(--space-md);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+  color: var(--color-muted);
+}
+
+.booking-checklist li {
+  position: relative;
+  padding-left: 1.25rem;
+}
+
+.booking-checklist li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.65em;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background-color: var(--color-sage);
+}
+
+.booking-contact-heading {
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: var(--color-charcoal);
+  margin-bottom: var(--space-sm);
+}
+
 /* ============================================================
    BUTTONS
    ============================================================ */
@@ -871,6 +937,29 @@ a:focus-visible {
 
 .site-footer__links a:hover {
   color: var(--color-sage-light);
+}
+
+.eeat {
+  max-width: 36rem;
+  margin-block: var(--space-sm);
+  padding-block: var(--space-sm);
+  border-block: 1px solid rgba(253, 252, 250, 0.15);
+  font-size: 0.8125rem;
+  line-height: 1.6;
+  color: rgba(253, 252, 250, 0.65);
+}
+
+.eeat__byline {
+  color: rgba(253, 252, 250, 0.85);
+  margin-bottom: 0.25rem;
+}
+
+.eeat__credentials {
+  margin-bottom: 0.25rem;
+}
+
+.eeat__reviewed time {
+  color: rgba(253, 252, 250, 0.55);
 }
 
 /* ============================================================
