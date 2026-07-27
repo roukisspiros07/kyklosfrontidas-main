@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Κλείστε μια συνεδρία συμβουλευτικής με τον Κύκλο Φροντίδας. Ο διαδικτυακός προγραμματισμός έρχεται σύντομα — επικοινωνήστε μαζί μας για να κανονίσετε ραντεβού.">
+
+  <title> Κύκλος Φροντίδας &amp; Ψυχοκοινωνική Υποστήριξη</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Source+Sans+3:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+
+      <a href="index.html" class="logo" aria-label="Κύκλος Φροντίδας — Αρχική">
+        <span class="logo__mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path d="M12 2C8.5 2 5.5 4.5 4 8c-1.5 3.5-1 7.5 1 10.5L12 22l7-3.5c2-3 2.5-7 1-10.5C18.5 4.5 15.5 2 12 2zm0 3c2.2 0 4 1.5 4.5 3.5-.5 2-1.5 4-4.5 6-3-2-4-4-4.5-6C8 6.5 9.8 5 12 5z"/>
+          </svg>
+        </span>
+        <span>Κύκλος Φροντίδας</span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Εναλλαγή μενού πλοήγησης">
+        <span class="nav-toggle__bar"></span>
+        <span class="nav-toggle__bar"></span>
+        <span class="nav-toggle__bar"></span>
+      </button>
+
+      <nav class="site-nav" id="site-nav" aria-label="Κύρια πλοήγηση">
+        <ul class="site-nav__list">
+          <li class="site-nav__item"><a class="site-nav__link" href="index.html">Αρχική</a></li>
+          <li class="site-nav__item"><a class="site-nav__link" href="services.html">Υπηρεσίες</a></li>
+          <li class="site-nav__item"><a class="site-nav__link site-nav__link--active" href="booking.html">Κλείστε μια Συνεδρία</a></li>
+        </ul>
+      </nav>
+
+    </div>
+  </header>
+
+  <main>
+
+    <section class="page-hero" aria-labelledby="booking-heading">
+      <div class="container">
+        <span class="section-label">Κλείστε μια Συνεδρία</span>
+        <h1 class="page-hero__title" id="booking-heading">Προγραμματίστε τον χρόνο σας μαζί μας</h1>
+        <p class="page-hero__text">
+          Η διαδικτυακή μας πύλη κρατήσεων ετοιμάζεται. Στο μεταξύ, παρακαλούμε επικοινωνήστε απευθείας μαζί μας
+          για να κλείσετε ραντεβού — με χαρά θα σας εξυπηρετήσουμε.
+        </p>
+      </div>
+    </section>
+
+    <section class="booking-section" aria-labelledby="wip-heading">
+      <div class="container">
+
+        <div class="wip-panel">
+          <div class="wip-panel__icon" aria-hidden="true">
+            <svg fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M11.42 15.17 17.25 21A2.652 2.652 0 0 0 21 17.25l-5.877-5.877M11.42 15.17l2.496-3.03c.317-.384.74-.626 1.208-.766M11.42 15.17l-4.655 5.653a2.548 2.548 0 1 1-3.586-3.586l6.837-5.63m5.108-.233c.55-.164 1.163-.188 1.743-.14a4.5 4.5 0 0 0 4.486-6.336l-3.276 3.277a3.004 3.004 0 0 1-2.25-2.25l3.276-3.276a4.5 4.5 0 0 0-6.336 4.486c.091 1.076-.071 2.264-.904 2.95l-.102.085m-1.745 1.437L5.909 7.5H4.5L2.25 3.75l1.5-1.5L7.5 4.5v1.409l4.26 4.26m-1.745 1.437 1.745-1.437m6.615 8.206L15.75 15.75M4.867 19.125h.008v.008h-.008v-.008Z"/>
+            </svg>
+          </div>
+
+          <span class="wip-panel__badge">Υπό Κατασκευή</span>
+          <h2 class="wip-panel__title" id="wip-heading">Οι διαδικτυακές κρατήσεις έρχονται σύντομα</h2>
+          <p class="wip-panel__text">
+            Ρυθμίζουμε έναν ασφαλή τρόπο για τον προγραμματισμό ραντεβού και την ολοκλήρωση πληρωμών διαδικτυακά.
+            Σας ευχαριστούμε για την υπομονή σας μέχρι να ολοκληρώσουμε αυτήν τη σελίδα.
+          </p>
+
+          <div class="wip-panel__actions">
+            <a class="btn btn--primary" href="index.html#contact">Επικοινωνήστε μαζί μας για Κράτηση</a>
+            <a class="btn btn--secondary" href="services.html">Δείτε τις Υπηρεσίες</a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="booking-section booking-section--alt">
+      <div class="container">
+        <span class="section-label">Πριν Κλείσετε</span>
+        <h2 class="section-title">Χρήσιμες πληροφορίες</h2>
+        <p class="text-muted" style="max-width: 42rem;">
+          Παρακαλούμε προσέλθετε λίγα λεπτά νωρίτερα για το πρώτο σας ραντεβού. Αν χρειαστεί να ακυρώσετε
+          ή να επαναπρογραμματίσετε, ζητάμε ειδοποίηση τουλάχιστον 24 ωρών. Για επείγοντα ζητήματα, καλέστε
+          μας απευθείας αντί να περιμένετε για διαδικτυακή κράτηση.
+        </p>
+        <p class="text-muted" style="max-width: 42rem; margin-top: var(--space-md);">
+          Έχετε ερωτήσεις; Καλέστε μας στο <a href="tel:+306974086691"> 697 4086691</a> ή στείλτε email στο
+          <a href="mailto:georgiampekou@yahoo.com">georgiampekou@yahoo.com</a>.
+        </p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <p class="site-footer__brand">Κύκλος Φροντίδας &amp; Ψυχοκοινωνική Υποστήριξη</p>
+      <ul class="site-footer__links">
+        <li><a href="index.html">Αρχική</a></li>
+        <li><a href="services.html">Υπηρεσίες</a></li>
+        <li><a href="booking.html">Κλείστε μια Συνεδρία</a></li>
+      </ul>
+      <p>&copy; 2026 Κύκλος Φροντίδας. Με την επιφύλαξη παντός δικαιώματος.</p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
