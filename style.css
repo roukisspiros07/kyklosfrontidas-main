@@ -13,6 +13,7 @@
   --color-charcoal:    #2c3338;
   --color-muted:       #5a6369;
   --color-accent:      #6b8f71;
+  --color-focus:       #33495c;
 
   --font-display: "Cormorant Garamond", Georgia, "Times New Roman", serif;
   --font-body:    "Source Sans 3", system-ui, -apple-system, sans-serif;
@@ -45,9 +46,14 @@
 }
 
 html {
-  scroll-behavior: smooth;
   scroll-padding-top: 5rem;
-  overflow-x: hidden;
+  overflow-x: clip;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
 }
 
 body {
@@ -57,7 +63,7 @@ body {
   color: var(--color-charcoal);
   background-color: var(--color-warm-white);
   -webkit-font-smoothing: antialiased;
-  overflow-x: hidden;
+  overflow-x: clip;
   max-width: 100%;
 }
 
@@ -79,8 +85,49 @@ a:focus-visible {
 }
 
 :focus-visible {
-  outline: 2px solid var(--color-sage);
+  outline: 3px solid var(--color-focus);
   outline-offset: 3px;
+}
+
+/* ============================================================
+   SKIP LINK
+   ============================================================ */
+.skip-link {
+  position: absolute;
+  top: -100%;
+  left: 1rem;
+  z-index: 1000;
+  padding: 0.75rem 1.25rem;
+  background-color: var(--color-charcoal);
+  color: var(--color-warm-white);
+  border-radius: 0 0 var(--radius-sm) var(--radius-sm);
+  font-weight: 600;
+  text-decoration: none;
+  transition: top 0.2s ease;
+}
+
+.skip-link:focus {
+  top: 0;
+  color: var(--color-warm-white);
+}
+
+.skip-link:focus-visible {
+  outline: 3px solid var(--color-sage-light);
+  outline-offset: -3px;
+}
+
+/* ============================================================
+   REDUCED MOTION
+   ============================================================ */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
 }
 
 /* ============================================================
@@ -1036,6 +1083,10 @@ a:focus-visible {
   .services-detail__grid {
     grid-template-columns: repeat(2, 1fr);
   }
+
+  .services-detail__grid .service-detail-card:nth-child(7) {
+    grid-column: 1 / -1;
+  }
 }
 
 @media (min-width: 768px) {
@@ -1062,9 +1113,12 @@ a:focus-visible {
     grid-template-columns: repeat(3, 1fr);
   }
 
-  .preview-grid--services .preview-card:nth-child(4),
-  .preview-grid--services .preview-card:nth-child(5) {
+  .preview-grid--services .preview-card:nth-child(4) {
     grid-column: span 1;
+  }
+
+  .preview-grid--services .preview-card:nth-child(5) {
+    grid-column: span 2;
   }
 
   .preview-grid--audience {

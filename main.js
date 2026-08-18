@@ -9,6 +9,14 @@
     nav.classList.toggle('is-open');
   });
 
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && nav.classList.contains('is-open')) {
+      nav.classList.remove('is-open');
+      toggle.setAttribute('aria-expanded', 'false');
+      toggle.focus();
+    }
+  });
+
   nav.querySelectorAll('.site-nav__link').forEach(function (link) {
     link.addEventListener('click', function () {
       toggle.setAttribute('aria-expanded', 'false');

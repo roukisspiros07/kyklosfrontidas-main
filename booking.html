@@ -19,6 +19,8 @@
 </head>
 <body>
 
+  <a class="skip-link" href="#main">Μετάβαση στο περιεχόμενο</a>
+
   <header class="site-header">
     <div class="container site-header__inner">
 
@@ -39,18 +41,17 @@
         <ul class="site-nav__list">
           <li class="site-nav__item"><a class="site-nav__link" href="index.html">Αρχική</a></li>
           <li class="site-nav__item"><a class="site-nav__link" href="services.html">Υπηρεσίες</a></li>
-          <li class="site-nav__item"><a class="site-nav__link site-nav__link--active" href="booking.html">Κλείστε μια Συνεδρία</a></li>
+          <li class="site-nav__item"><a class="site-nav__link site-nav__link--active" href="booking.html" aria-current="page">Κλείστε μια Συνεδρία</a></li>
         </ul>
       </nav>
 
     </div>
   </header>
 
-  <main>
+  <main id="main">
 
     <section class="page-hero" aria-labelledby="booking-heading">
       <div class="container">
-        <span class="section-label">Κλείστε μια Συνεδρία</span>
         <h1 class="page-hero__title" id="booking-heading">Πώς κλείνω ραντεβού στον Κύκλο Φροντίδας;</h1>
         <p class="answer-block page-hero__text">
           Για να κλείσετε συνεδρία στον <strong>Κύκλο Φροντίδας</strong>, καλέστε στο
@@ -101,7 +102,6 @@
 
     <section class="booking-section booking-section--alt" aria-labelledby="before-booking-heading">
       <div class="container">
-        <span class="section-label">Πριν Κλείσετε</span>
         <h2 class="section-title" id="before-booking-heading">Τι πρέπει να γνωρίζω πριν το πρώτο ραντεβού;</h2>
 
         <ul class="booking-checklist">
