@@ -880,6 +880,17 @@ a:focus-visible {
   background-color: var(--color-cream);
 }
 
+.booking-embed {
+  margin-block: var(--space-lg);
+  height: 720px;
+}
+
+@media (max-width: 767px) {
+  .booking-embed {
+    height: 660px;
+  }
+}
+
 .wip-panel {
   max-width: 36rem;
   margin-inline: auto;

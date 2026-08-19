@@ -1,0 +1,10 @@
+{
+  "name": "kyklosfrontidas",
+  "private": true,
+  "scripts": {
+    "start": "live-server --host=127.0.0.1 --open=./"
+  },
+  "devDependencies": {
+    "live-server": "^1.2.2"
+  }
+}
