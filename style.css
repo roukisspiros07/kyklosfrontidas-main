@@ -2,18 +2,32 @@
    DESIGN TOKENS — adjust colors and spacing here
    ============================================================ */
 :root {
-  --color-sage:        #8fa88a;
+  /* 3 PRIMARY */
+  --color-sage:        #8fa88a;   /* brand green */
+  --color-charcoal:    #2c3338;   /* near-black text/dark */
+  --color-cream:       #f7f4ef;   /* light warm background */
+
+  /* 1 ACCENT */
+  --color-accent:      #5c6e58;   /* deep sage — CTAs, links, highlights */
+
+  /* 1 NEUTRAL */
+  --color-warm-white:  #fdfcfa;   /* surfaces & white-on-dark */
+
+  /* shades within the 5 above */
   --color-sage-light:  #c5d4c0;
   --color-sage-dark:   #5c6e58;
-  --color-slate:       #4a6274;
-  --color-slate-light: #7a94a8;
-  --color-cream:       #f7f4ef;
-  --color-warm-white:  #fdfcfa;
-  --color-sand:        #e8e2d8;
-  --color-charcoal:    #2c3338;
-  --color-muted:       #5a6369;
-  --color-accent:      #6b8f71;
-  --color-focus:       #33495c;
+  --color-muted:       #5c6468;   /* softened charcoal */
+  --color-sand:        #e8e2d8;   /* deeper cream for borders */
+  --color-focus:       #2f3a2d;   /* dark sage-grey focus ring */
+
+  /* compatibility aliases (same palette — no new hues) */
+  --color-slate:       var(--color-accent);
+  --color-slate-light: var(--color-sage-light);
+
+  /* dark surface that stays dark in both modes */
+  --color-footer-bg:   #2c3338;
+
+  color-scheme: light dark;
 
   --font-display: "Cormorant Garamond", Georgia, "Times New Roman", serif;
   --font-body:    "Source Sans 3", system-ui, -apple-system, sans-serif;
@@ -273,6 +287,7 @@ a:focus-visible {
 .btn--primary:focus-visible {
   background-color: var(--color-sage-dark);
   color: var(--color-warm-white);
+  filter: brightness(1.12);
   transform: translateY(-1px);
 }
 
@@ -419,7 +434,7 @@ a:focus-visible {
   position: relative;
   padding-block: clamp(4rem, 10vw, 7rem);
   background:
-    linear-gradient(160deg, var(--color-cream) 0%, var(--color-warm-white) 45%, #eef2f0 100%);
+    linear-gradient(160deg, var(--color-cream) 0%, var(--color-warm-white) 45%, #f1efe9 100%);
   overflow: hidden;
 }
 
@@ -667,7 +682,7 @@ a:focus-visible {
   margin-inline: auto;
   margin-bottom: var(--space-md);
   border-radius: 50%;
-  background: linear-gradient(135deg, var(--color-sage-light), rgba(74, 98, 116, 0.15));
+  background: linear-gradient(135deg, var(--color-sage-light), rgba(44, 51, 56, 0.12));
   display: flex;
   align-items: center;
   justify-content: center;
@@ -844,8 +859,8 @@ a:focus-visible {
   margin-top: var(--space-md);
   padding: var(--space-md);
   border-radius: var(--radius-md);
-  background-color: rgba(74, 98, 116, 0.08);
-  border: 1px solid rgba(74, 98, 116, 0.15);
+  background-color: rgba(44, 51, 56, 0.06);
+  border: 1px solid rgba(44, 51, 56, 0.12);
   font-size: 0.9375rem;
   color: var(--color-slate);
 }
@@ -882,7 +897,7 @@ a:focus-visible {
   margin-inline: auto;
   margin-bottom: var(--space-md);
   border-radius: 50%;
-  background: linear-gradient(135deg, var(--color-sage-light), rgba(74, 98, 116, 0.12));
+  background: linear-gradient(135deg, var(--color-sage-light), rgba(44, 51, 56, 0.12));
   display: flex;
   align-items: center;
   justify-content: center;
@@ -1010,7 +1025,7 @@ a:focus-visible {
    ============================================================ */
 .site-footer {
   padding-block: var(--space-lg);
-  background-color: var(--color-charcoal);
+  background-color: var(--color-footer-bg);
   color: rgba(253, 252, 250, 0.7);
   font-size: 0.875rem;
 }
@@ -1026,7 +1041,7 @@ a:focus-visible {
 .site-footer__brand {
   font-family: var(--font-display);
   font-size: 1.125rem;
-  color: var(--color-warm-white);
+  color: rgba(253, 252, 250, 0.95);
 }
 
 .site-footer__links {
@@ -1194,5 +1209,51 @@ a:focus-visible {
   .site-nav__link {
     display: block;
     padding: var(--space-sm) 0;
+  }
+}
+
+/* ============================================================
+   DARK MODE
+   ============================================================ */
+@media (prefers-color-scheme: dark) {
+  :root {
+    /* surfaces & backgrounds */
+    --color-warm-white:  #121513;   /* canvas / base */
+    --color-cream:       #1a1e1b;   /* cards / elevated containers */
+    --color-sand:        #28302a;   /* borders & dividers */
+    --color-footer-bg:   #0d100e;   /* footer / ground layer */
+
+    /* typography */
+    --color-charcoal:    #eef2ed;   /* primary text */
+    --color-muted:       #9ca89f;   /* secondary / muted text */
+
+    /* brand & accents */
+    --color-sage:        #a3bfa0;   /* brand sage */
+    --color-sage-dark:   #7ca67b;   /* deep sage / CTA */
+    --color-accent:      #7ca67b;   /* CTA accent */
+    --color-sage-light:  #1f2d22;   /* sage tint / badge bg */
+    --color-focus:       #a3bfa0;   /* focus ring */
+  }
+
+  .site-header {
+    background-color: rgba(18, 21, 19, 0.92);
+  }
+
+  .hero,
+  .page-hero {
+    background: linear-gradient(160deg, #1a1e1b 0%, #121513 100%);
+  }
+
+  .contact__notice {
+    background-color: rgba(238, 242, 237, 0.05);
+    border-color: rgba(238, 242, 237, 0.12);
+  }
+
+  .site-footer__links a:hover {
+    color: var(--color-sage);
+  }
+
+  .skip-link:focus-visible {
+    outline-color: var(--color-footer-bg);
   }
 }
