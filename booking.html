@@ -7,7 +7,7 @@
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://kyklosfrontidas.com/booking.html">
 
-  <title>Κλείστε μια Συνεδρία | Κοινωνική Λειτουργός Κόρινθος — Κύκλος Φροντίδας</title>
+  <title>Κλείστε μια Συνεδρία | Κοινωνική Λειτουργός Κόρινθος | Κύκλος Φροντίδας</title>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -24,7 +24,7 @@
   <header class="site-header">
     <div class="container site-header__inner">
 
-      <a href="index.html" class="logo" aria-label="Κύκλος Φροντίδας — Αρχική">
+      <a href="index.html" class="logo" aria-label="Κύκλος Φροντίδας, Αρχική">
         <span class="logo__mark" aria-hidden="true">
           <img src="images/kyklos-2.png" alt="" width="40" height="40">
         </span>
@@ -53,13 +53,15 @@
 
     <section class="page-hero" aria-labelledby="booking-heading">
       <div class="container">
-        <span class="section-label">Κλείστε μια Συνεδρία</span>
-        <h1 class="page-hero__title" id="booking-heading">Πώς κλείνω ραντεβού στον Κύκλο Φροντίδας;</h1>
+        <h1 class="page-hero__title" id="booking-heading">Κλείστε ραντεβού</h1>
         <p class="answer-block page-hero__text">
           Για να κλείσετε συνεδρία στον <strong>Κύκλο Φροντίδας</strong>, χρησιμοποιήστε το
           <strong>ημερολόγιο κρατήσεων</strong> παρακάτω ή καλέστε στο
           <strong><a href="tel:+306974086691">697 4086691, 699 2190393</a></strong>.
           Οι συνεδρίες γίνονται <strong>μόνο κατόπιν ραντεβού</strong>.
+        </p>
+        <p class="hero__hours">
+          <strong>Διαθέσιμα ραντεβού:</strong> Καθημερινά <span class="nowrap">9:00-21:00</span>.
         </p>
       </div>
     </section>
@@ -73,11 +75,14 @@
             Επιλέξτε διαθέσιμη ημερομηνία και ώρα από το ημερολόγιο.
             Θα λάβετε αυτόματη επιβεβαίωση και υπενθύμιση στο email σας.
           </p>
+          <p class="booking-event-summary">
+            <strong>Συνεδρία στο χώρο μας</strong>, 45 λεπτά, Ερμού 55-57, Κόρινθος.
+          </p>
         </header>
 
         <div class="booking-embed">
           <!-- Cal inline embed code begins -->
-          <div style="width:100%;height:100%;overflow:scroll" id="my-cal-inline-συνεδρια"></div>
+          <div class="booking-embed__frame" id="my-cal-inline-συνεδρια" role="region" aria-label="Ημερολόγιο κρατήσεων" tabindex="0"></div>
           <script type="text/javascript">
             (function (C, A, L) { let p = function (a, ar) { a.q.push(ar); }; let d = C.document; C.Cal = C.Cal || function () { let cal = C.Cal; let ar = arguments; if (!cal.loaded) { cal.ns = {}; cal.q = cal.q || []; d.head.appendChild(d.createElement("script")).src = A; cal.loaded = true; } if (ar[0] === L) { const api = function () { p(api, arguments); }; const namespace = ar[1]; api.q = api.q || []; if(typeof namespace === "string"){cal.ns[namespace] = cal.ns[namespace] || api;p(cal.ns[namespace], ar);p(cal, ["initNamespace", namespace]);} else p(cal, ar); return;} p(cal, ar); }; })(window, "https://app.cal.com/embed/embed.js", "init");
             Cal("init", "συνεδρια", {origin:"https://app.cal.com"});
@@ -90,7 +95,7 @@
               calLink: "kuklos-frontidas-6ygqlk/συνεδρια",
             });
 
-            Cal.ns["συνεδρια"]("ui", {"hideEventTypeDetails":false,"layout":"month_view"});
+            Cal.ns["συνεδρια"]("ui", {"hideEventTypeDetails":true,"showTimezoneWhenEventDetailsHidden":true,"layout":"month_view"});
           </script>
           <!-- Cal inline embed code ends -->
         </div>
@@ -99,8 +104,7 @@
 
     <section class="booking-section booking-section--alt" aria-labelledby="before-booking-heading">
       <div class="container">
-        <span class="section-label">Πριν Κλείσετε</span>
-        <h2 class="section-title" id="before-booking-heading">Τι πρέπει να γνωρίζω πριν το πρώτο ραντεβού;</h2>
+        <h2 class="section-title" id="before-booking-heading">Πριν από το πρώτο ραντεβού</h2>
 
         <ul class="booking-checklist">
           <li>Προσέλθετε λίγα λεπτά νωρίτερα στην πρώτη σας συνεδρία.</li>

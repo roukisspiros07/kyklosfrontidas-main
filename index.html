@@ -35,15 +35,9 @@
     "openingHoursSpecification": [
       {
         "@type": "OpeningHoursSpecification",
-        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
         "opens": "09:00",
-        "closes": "18:00"
-      },
-      {
-        "@type": "OpeningHoursSpecification",
-        "dayOfWeek": "Saturday",
-        "opens": "09:00",
-        "closes": "18:00"
+        "closes": "21:00"
       }
     ],
     "areaServed": ["Κόρινθος", "Κορινθία", "Λουτράκι", "Νέα Κόρινθος"],
@@ -68,7 +62,7 @@
   <header class="site-header">
     <div class="container site-header__inner">
 
-      <a href="index.html" class="logo" aria-label="Κύκλος Φροντίδας — Αρχική">
+      <a href="index.html" class="logo" aria-label="Κύκλος Φροντίδας, Αρχική">
         <span class="logo__mark" aria-hidden="true">
           <img src="images/kyklos-2.png" alt="" width="40" height="40">
         </span>
@@ -102,17 +96,57 @@
             Κύκλος Φροντίδας
           </h1>
           <p class="answer-block hero__text">
-            Ο <strong>Κύκλος Φροντίδας</strong> είναι υπηρεσία <strong>ψυχοκοινωνικής φροντίδας και υποστήριξης</strong>
-            για <strong>εφήβους</strong>, <strong>ζευγάρια</strong>, <strong>οικογένειες</strong>, <strong>ενήλικες</strong>
-            και <strong>ηλικιωμένους</strong>. Προσφέρει συμβουλευτική ένας-προς-έναν, ψυχοεκπαίδευση, βιωματικές ομάδες,
-            διασύνδεση με οργανισμούς και κατ' οίκον (ιατρική και νοσηλευτική φροντίδα και εκπαίδευση). Οι συνεδρίες γίνονται μόνο κατόπιν ραντεβού,
-            με εχεμύθεια και εξατομικευμένο σχέδιο υποστήριξης.
+            Ο <strong>Κύκλος Φροντίδας</strong> προσφέρει <strong>συμβουλευτική σε ενήλικες και ζευγάρια</strong>.
+            Συναντιόμαστε σε έναν ασφαλή, εμπιστευτικό χώρο για συναισθηματικές προκλήσεις,
+            σχέσεις και μεταβάσεις ζωής.
           </p>
           <div class="hero__actions">
             <a class="btn btn--primary" href="booking.html">Κλείστε μια συνεδρία</a>
             <a class="btn btn--secondary" href="services.html">Προβολή όλων των υπηρεσιών</a>
           </div>
+          <p class="hero__hours">
+            <strong>Διαθέσιμα ραντεβού:</strong> Καθημερινά <span class="nowrap">9:00-21:00</span>.
+          </p>
         </div>
+      </div>
+    </section>
+
+    <section class="therapist" id="therapist" aria-labelledby="therapist-heading">
+      <div class="container therapist__grid">
+
+        <figure class="therapist__media">
+          <!-- PLACEHOLDER: replace with a real photo of the team. No real team photo exists in the repository. -->
+          <div class="therapist__photo-placeholder">
+            <span class="therapist__photo-initials" aria-hidden="true">ΡΣ · ΜΓ</span>
+          </div>
+          <figcaption class="therapist__photo-note">Φωτογραφία ομάδας προς προσθήκη</figcaption>
+        </figure>
+
+        <div class="therapist__body">
+          <h2 class="section-title" id="therapist-heading">Η ομάδα μας</h2>
+
+          <!-- TODO(content): add professional registration numbers when confirmed. -->
+          <ul class="therapist__list">
+            <li class="therapist__person">
+              <p class="therapist__name">Ρούκη Σοφία</p>
+              <p class="therapist__role">Κοινωνική Λειτουργός</p>
+            </li>
+            <li class="therapist__person">
+              <p class="therapist__name">Μπέκου Γεωργία</p>
+              <p class="therapist__role">Κοινωνική Λειτουργός, κάτοχος μεταπτυχιακού τίτλου, με εκπαίδευση στη συστημική οικογενειακή θεραπεία</p>
+            </li>
+          </ul>
+
+          <p class="section-intro">
+            Δύο κοινωνικές λειτουργοί. Η ομάδα μας έχει 25ετή επαγγελματική πορεία
+            στην ψυχοκοινωνική υποστήριξη ανθρώπων και οικογενειών.
+          </p>
+
+          <p class="therapist__link">
+            <a href="philosophy.html#team">Γνωρίστε την ομάδα</a>
+          </p>
+        </div>
+
       </div>
     </section>
 
@@ -120,8 +154,7 @@
       <div class="container about__grid">
 
         <div class="about__body">
-          <span class="section-label">Σχετικά με εμάς</span>
-          <h2 class="section-title" id="about-heading">Τι είναι ο Κύκλος Φροντίδας και πώς λειτουργεί;</h2>
+          <h2 class="section-title" id="about-heading">Η προσέγγισή μας</h2>
 
           <p class="section-intro">
             Ο Κύκλος Φροντίδας παρέχει <strong>ασφαλή, εμπιστευτικό χώρο</strong> όπου μπορείτε να εκφράσετε
@@ -129,7 +162,7 @@
           </p>
 
           <p>
-            Συνεργαζόμαστε με άτομα, ζευγάρια και οικογένειες σε κάθε στάδιο ζωής —
+            Συνεργαζόμαστε με άτομα, ζευγάρια και οικογένειες σε κάθε στάδιο ζωής,
             από την εφηβεία έως τα μεταγενέστερα χρόνια.
           </p>
 
@@ -138,26 +171,32 @@
             και προστασία της αυτονομίας σας.
           </p>
 
-          <div class="info-note">
-            <h3 class="info-note__title">Πώς εξελίσσεται η συνεργασία μας;</h3>
+          <details class="info-note">
+            <summary class="disclosure-summary">
+              <h3 class="info-note__title">Η πορεία της συνεργασίας</h3>
+            </summary>
             <ul class="about__list">
-              <li><strong>Πρώτη επικοινωνία:</strong> μιλάμε τηλεφωνικά ή γραπτώς για να ακούσουμε την ανάγκη σας και να απαντήσουμε στις πρώτες απορίες — χωρίς καμία δέσμευση.</li>
+              <li><strong>Πρώτη επικοινωνία:</strong> μιλάμε τηλεφωνικά ή γραπτώς για να ακούσουμε την ανάγκη σας και να απαντήσουμε στις πρώτες απορίες, χωρίς καμία δέσμευση.</li>
               <li><strong>Πρώτη συνεδρία:</strong> ήρεμη συνάντηση με επίκεντρο εσάς· καταγράφουμε το ιστορικό σας και συμφωνούμε από κοινού τους στόχους.</li>
               <li><strong>Σχέδιο υποστήριξης:</strong> σχεδιάζουμε μαζί εξατομικευμένα βήματα, σε λίγες συνεδρίες, θέτοντας βραχυπρόθεσμους στόχους.</li>
               <li><strong>Ανασκόπηση:</strong> σε τακτά διαστήματα αξιολογούμε την πρόοδο και προσαρμόζουμε την προσέγγιση στις ανάγκες σας.</li>
             </ul>
-          </div>
+          </details>
         </div>
 
         <aside class="about__aside">
-          <h3 class="about__aside-title">Τι να περιμένετε από εμάς;</h3>
-          <ul class="about__list">
-            <li>Θερμό και άνετο περιβάλλον συνεδρίας</li>
-            <li>Απόλυτη εχεμύθεια και ιδιωτικότητα</li>
-            <li>Συνεργασία με επίκεντρο εσάς</li>
-            <li>Υποστήριξη εξατομικευμένη στις ανάγκες σας</li>
-            <li>Διασύνδεση με εξωτερικούς οργανισμούς όταν χρειάζεται</li>
-          </ul>
+          <details>
+            <summary class="disclosure-summary">
+              <h3 class="about__aside-title">Τι να περιμένετε</h3>
+            </summary>
+            <ul class="about__list">
+              <li>Θερμό και άνετο περιβάλλον συνεδρίας</li>
+              <li>Απόλυτη εχεμύθεια και ιδιωτικότητα</li>
+              <li>Συνεργασία με επίκεντρο εσάς</li>
+              <li>Υποστήριξη εξατομικευμένη στις ανάγκες σας</li>
+              <li>Διασύνδεση με εξωτερικούς οργανισμούς όταν χρειάζεται</li>
+            </ul>
+          </details>
         </aside>
 
       </div>
@@ -167,62 +206,70 @@
       <div class="container">
 
         <header class="preview-section__header text-center">
-          <span class="section-label">Οι υπηρεσίες μας</span>
-          <h2 class="section-title" id="services-preview-heading">Ποιες ψυχοκοινωνικές υπηρεσίες προσφέρει ο Κύκλος Φροντίδας;</h2>
+          <h2 class="section-title" id="services-preview-heading">Οι υπηρεσίες μας</h2>
           <p class="section-intro">
-            Από ατομική συμβουλευτική και ομαδικά προγράμματα έως φροντίδα στο σπίτι —
+            Από ατομική συμβουλευτική και ομαδικά προγράμματα έως φροντίδα στο σπίτι,
             συναντιόμαστε εκεί όπου νιώθετε άνετα.
           </p>
         </header>
 
         <div class="preview-grid preview-grid--services">
 
-          <article class="preview-card">
-            <h3 class="preview-card__title">Συμβουλευτική</h3>
+          <details class="preview-card">
+            <summary class="disclosure-summary">
+              <h3 class="preview-card__title">Συμβουλευτική</h3>
+            </summary>
             <p class="preview-card__text">
               Επαγγελματική καθοδήγηση <strong>ένας-προς-έναν</strong> για συναισθηματικές προκλήσεις,
               μεταβάσεις ζωής και προσωπική ανάπτυξη.
             </p>
-            <a class="preview-card__link" href="services.html">Μάθετε περισσότερα &rarr;</a>
-          </article>
+          </details>
 
-          <article class="preview-card">
-            <h3 class="preview-card__title">Ψυχοεκπαίδευση</h3>
+          <details class="preview-card">
+            <summary class="disclosure-summary">
+              <h3 class="preview-card__title">Ψυχοεκπαίδευση</h3>
+            </summary>
             <p class="preview-card__text">
               Δομημένα προγράμματα για <strong>ρύθμιση συναισθημάτων</strong>, επικοινωνία
               και ανθεκτικότητα με τεκμηριωμένες ψυχολογικές μεθόδους.
             </p>
-            <a class="preview-card__link" href="services.html">Μάθετε περισσότερα &rarr;</a>
-          </article>
+          </details>
 
-          <article class="preview-card">
-            <h3 class="preview-card__title">Βιωματικές Ομάδες</h3>
+          <details class="preview-card">
+            <summary class="disclosure-summary">
+              <h3 class="preview-card__title">Βιωματικές Ομάδες</h3>
+            </summary>
             <p class="preview-card__text">
               Ομαδικές συνεδρίες για σύνδεση, εκπαίδευση και αλληλοϋποστήριξη
               σε επαγγελματικά καθοδηγούμενο περιβάλλον.
             </p>
-            <a class="preview-card__link" href="services.html">Μάθετε περισσότερα &rarr;</a>
-          </article>
+          </details>
 
-          <article class="preview-card">
-            <h3 class="preview-card__title">Διασύνδεση με Οργανισμούς</h3>
+          <details class="preview-card">
+            <summary class="disclosure-summary">
+              <h3 class="preview-card__title">Διασύνδεση με Οργανισμούς</h3>
+            </summary>
             <p class="preview-card__text">
               Συνεργασία με <strong>σχολεία</strong>, κοινωνικές ομάδες και παρόχους υγείας
               για συντονισμένη, ολιστική φροντίδα.
             </p>
-            <a class="preview-card__link" href="services.html">Μάθετε περισσότερα &rarr;</a>
-          </article>
+          </details>
 
-          <article class="preview-card">
-            <h3 class="preview-card__title">Κατ' οίκον φροντίδα</h3>
+          <details class="preview-card">
+            <summary class="disclosure-summary">
+              <h3 class="preview-card__title">Κατ' οίκον φροντίδα</h3>
+            </summary>
             <p class="preview-card__text">
               Υπηρεσίες στο σπίτι για όσους λειτουργούν καλύτερα σε γνώριμο περιβάλλον,
               συμπεριλαμβανομένων ηλικιωμένων και οικογενειών με σύνθετες ανάγκες.
             </p>
-            <a class="preview-card__link" href="services.html">Μάθετε περισσότερα &rarr;</a>
-          </article>
+          </details>
 
         </div>
+
+        <p class="text-center" style="margin-top: var(--space-lg);">
+          <a class="btn btn--secondary" href="services.html">Προβολή όλων των υπηρεσιών</a>
+        </p>
 
       </div>
     </section>
@@ -231,8 +278,7 @@
       <div class="container">
 
         <header class="preview-section__header text-center">
-          <span class="section-label">Σε Ποιους Απευθυνόμαστε</span>
-          <h2 class="section-title" id="audience-heading">Για ποιους πληθυσμούς είναι κατάλληλη η φροντίδα;</h2>
+          <h2 class="section-title" id="audience-heading">Σε ποιους απευθυνόμαστε</h2>
           <p class="section-intro">
             Το γραφείο υποστηρίζει διαφορετικούς πληθυσμούς με προσεγγίσεις
             προσαρμοσμένες σε κάθε στάδιο ζωής και δυναμική σχέσεων.
@@ -288,8 +334,7 @@
       <div class="container location__grid">
 
         <div class="location__details">
-          <span class="section-label">Βρείτε Μας</span>
-          <h2 class="section-title" id="location-heading">Πού βρίσκεται ο Κύκλος Φροντίδας;</h2>
+          <h2 class="section-title" id="location-heading">Πού θα μας βρείτε</h2>
 
           <p class="section-intro">
             Ερμού 55-57, Κόρινθος 20100
@@ -302,7 +347,7 @@
           </p>
 
           <p>
-            Οι επισκέψεις γίνονται <strong>μόνο κατόπιν ραντεβού</strong> — επικοινωνήστε πριν την πρώτη επίσκεψη,
+            Οι επισκέψεις γίνονται <strong>μόνο κατόπιν ραντεβού</strong>. Επικοινωνήστε πριν την πρώτη επίσκεψη,
             ώστε να σας δώσουμε ακριβείς οδηγίες πρόσβασης και πληροφορίες πάρκινγκ για την ημέρα της συνεδρίας σας.
           </p>
         </div>
@@ -310,7 +355,7 @@
         <div class="location__map">
           <iframe
             src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3146.7002435270833!2d22.929664276530495!3d37.93743270277255!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14a015908aa2d7c7%3A0xb8b4fe52e6b6af13!2zzprPjc66zrvOv8-CIM-Gz4HOv869z4TOr860zrHPgg!5e0!3m2!1sel!2sgr!4v1785167016363!5m2!1sel!2sgr"
-            title="Χάρτης — Κύκλος Φροντίδας, Ερμού 57, Κόρινθος"
+            title="Χάρτης, Κύκλος Φροντίδας, Ερμού 57, Κόρινθος"
             loading="lazy"
             referrerpolicy="no-referrer-when-downgrade"
             allowfullscreen=""></iframe>
@@ -323,8 +368,7 @@
       <div class="container">
 
         <header class="text-center" style="margin-bottom: var(--space-xl);">
-          <span class="section-label">Επικοινωνία</span>
-          <h2 class="section-title" id="contact-heading">Πώς επικοινωνώ για αρχική συνεδρία;</h2>
+          <h2 class="section-title" id="contact-heading">Επικοινωνία και πρώτη συνεδρία</h2>
           <p class="section-intro">
             Καλέστε ή στείλτε email για προγραμματισμό αρχικής συνεδρίας ή ερωτήσεις για τις υπηρεσίες.
           </p>
@@ -399,16 +443,8 @@
                 </thead>
                 <tbody>
                   <tr>
-                    <td>Δευτέρα – Παρασκευή</td>
-                    <td><strong>9:00 – 18:00</strong></td>
-                  </tr>
-                  <tr>
-                    <td>Σάββατο</td>
-                    <td>Κατόπιν ραντεβού</td>
-                  </tr>
-                  <tr>
-                    <td>Κυριακή</td>
-                    <td>Κλειστά</td>
+                    <td>Καθημερινά</td>
+                    <td><strong>9:00-21:00</strong></td>
                   </tr>
                 </tbody>
               </table>
